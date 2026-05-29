@@ -7,10 +7,10 @@ import datetime
 import os
 
 # insert your Telegram bot token here
-bot = telebot.TeleBot('8727746450:AAFAbJG2naf-dinJXNkf1MKjd1S8MZh3uD8')
+bot = telebot.TeleBot('8922037345:AAGNntY8lo3g0K_zW_WLpyXNIklsinoyxZw')
 
 # Admin user IDs
-admin_id = ["5984965552"]
+admin_id = ["6995194591"]
 
 # File to store allowed user IDs
 USER_FILE = "users.txt"
